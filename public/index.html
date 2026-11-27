@@ -1,0 +1,6 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Campus Workshop Booking</title><link rel="stylesheet" href="style.css"></head>
+<body><main class="container"><h1>Campus Workshop Booking</h1>
+<h2>Workshop List</h2><label for="workshops">Select a workshop</label><select id="workshops"><option value="">Select a workshop</option></select>
+<h2>Workshop Details</h2><div id="details" hidden><p>Workshop: <span id="title"></span></p><p>Room: <span id="room"></span></p><p>Capacity: <span id="capacity"></span></p><p>Available seats: <span id="available"></span></p></div>
+<h2>Booking Form</h2><form id="bookingForm"><label for="studentName">Student name</label><input id="studentName" type="text" placeholder="Enter your name" required><button type="submit">Book</button></form><p id="message" aria-live="polite"></p></main><script src="app.js"></script></body></html>

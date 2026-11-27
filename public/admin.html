@@ -1,0 +1,8 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Workshop Bookings</title><link rel="stylesheet" href="/style.css"></head>
+<body><main class="container"><h1>Workshop Bookings</h1>
+<label for="workshops">Select a workshop</label><select id="workshops"><option value="">Select a workshop</option></select>
+<button id="refresh" disabled>Refresh</button>
+<section id="summary" hidden><p>Total bookings: <span id="total"></span></p><p>Available seats: <span id="available"></span></p>
+<table><thead><tr><th>Booking reference</th><th>Student name</th></tr></thead><tbody id="bookings"></tbody></table></section>
+<p id="message" aria-live="polite"></p></main><script src="/admin.js"></script></body></html>
